@@ -1,0 +1,12 @@
+PRA Rulebook – Own Funds:
+
+Common Equity Tier 1 (CET1) capital includes:
+- Paid-up capital instruments
+- Retained earnings
+
+EBA COREP Instructions:
+
+Template C 01.00:
+Row 010: Issued share capital
+Row 020: Retained earnings
+Row 030: CET1 Capital (sum of components)
